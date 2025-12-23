@@ -1,0 +1,4 @@
+Model,Accuracy (%),Precision,Recall,F1-Score
+CNN Non-Pretrained,68.45,0.69,0.68,0.67
+MobileNetV2,82.3,0.83,0.82,0.82
+ResNet50,86.75,0.87,0.87,0.87
